@@ -1,0 +1,27 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [
+    "ads"
+  ],
+  "homepage": "https://github.com/Omaya404/the-good-corner#readme",
+  "bugs": {
+    "url": "https://github.com/Omaya404/the-good-corner/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/Omaya404/the-good-corner.git"
+  },
+  "license": "ISC",
+  "author": "Omaya BATTOUR",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "ts-node-dev ./src/index.ts"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
